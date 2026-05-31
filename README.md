@@ -9,7 +9,4 @@
 - **Languages:** Python, C/C++, Bash Script
 - **Frameworks & Tools:** YOLOv8, OpenCV, Django, PyQt5, Altium Designer, OptiSystem, Git/GitHub
 
-### 📊 GitHub Activity Graph
-Here is my weekly development activity graph:
 
-[![Năng's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nguyentainang246s-aduvip&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
