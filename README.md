@@ -9,8 +9,7 @@
 - **Languages:** Python, C/C++, Bash Script
 - **Frameworks & Tools:** YOLOv8, OpenCV, Django, PyQt5, Altium Designer, OptiSystem, Git/GitHub
 
-### 📊 GitHub Stats
-Here are some of my automated development statistics:
+### 📊 GitHub Activity Graph
+Here is my weekly development activity graph:
 
-![Năng's GitHub stats](https://github-readme-stats.vercel.app/api?username=nguyentainang246s-aduvip&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nguyentainang246s-aduvip&layout=compact&theme=radical)
+[![Năng's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nguyentainang246s-aduvip&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
